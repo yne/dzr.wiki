@@ -71,5 +71,7 @@ The keys are unziped into 2 UInt8Array, in little endian.
 Zip them back to get the Blowfish/CBC key, aka the "Gaël" key:
 
 ```js
-[103,52,101,...].map(e=>String.fromCharCode(e)).join('')
+a=[97, ... 103]
+b=[49, ... 52]
+[].concat(...a.map((c,i)=>[a[i],b[i]]).reverse()).map(e=>String.fromCharCode(e)).join('')
 ```
