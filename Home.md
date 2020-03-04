@@ -53,7 +53,7 @@ A closer look to the AES cyphering scope will give us the 16 Bytes AES key.
 Congratulation, you just found the AES key, aka the "jo" key, just convert it in ASCII.
 
 ```
-[106,111,54,...].map(e=>String.fromCharCode(e)).join('')
+[...key].map(e=>String.fromCharCode(e)).join('')
 ```
 
 ## `DZR_CBC`
