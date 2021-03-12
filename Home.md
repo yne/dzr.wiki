@@ -47,8 +47,9 @@ b=[49, ... 52]
 ## `DZR_API`
 :heavy_check_mark: **Recommended** 
 
-This method use the undocumented mobile endpoint `api.deezer.com/1.0/gateway.php` which require an `api_key` parameter.
-To find the `api_key` value examples, simply google for the previous url, and you shall find an `api_key` example.
+- download the latest [deezer.android.app](https://apps.evozi.com/apk-downloader/?id=deezer.android.app)
+- grep the key: `zipgrep -hoa '[0-9A-Z]{64}' deezer.*.apk classes.dex | grep -Pv '[0-9]{63}' | grep -Pv '[A-Z]{64}'`
+- if you don't have zipgrep (windows without WSL) : see instructions [here](https://github.com/yne/dzr/issues/7#issue-830298046).
 
 ## `DZR_SID`
 
