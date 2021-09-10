@@ -21,4 +21,7 @@ a=[97, ... 103]
 b=[49, ... 52]
 [].concat(...a.map((c,i)=>[a[i],b[i]]).reverse()).map(e=>String.fromCharCode(e)).join('')
 ```
-- Store the key as an `DZR_CBC` environment variable (`DZR_CBC=g4....a1`)
+- Add a new `DZR_CBC` environment variable in your `.profile` with the key value:
+```
+echo "export DZR_CBC=g4............a1" >> $HOME/.profile
+````
